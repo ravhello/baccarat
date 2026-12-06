@@ -23,3 +23,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests -v
       - run: python baccarat_simulation_modular.py --hands 100 --seeds 42 --json out/smoke.json
+      - run: python -m baccarat_lab counting --shoes 16 --seed 42 --visible-burn --json out/counting-smoke.json

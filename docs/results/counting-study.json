@@ -1,0 +1,398 @@
+{
+  "configuration": {
+    "decks": 8,
+    "shoes": 100000,
+    "seed": 20261206,
+    "cut_mean": 52,
+    "cut_sd": 3,
+    "cut_policy": "One rounded normal reserve per shoe, clamped to 6\u2013415 cards. Stop before the next coup.",
+    "burn_policy": "No burn.",
+    "payouts": [
+      150,
+      215,
+      225,
+      200,
+      120,
+      110,
+      45,
+      45,
+      80,
+      80
+    ],
+    "thresholds": [
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      4,
+      6,
+      6
+    ],
+    "active_totals": [
+      7,
+      6,
+      0,
+      8,
+      9,
+      5,
+      4,
+      2
+    ],
+    "banker_commission": 0.05,
+    "base_ratios": [
+      0,
+      1,
+      2,
+      5,
+      10
+    ],
+    "side_policy": "One unit per archived true-count signal among the active totals before the coup.",
+    "main_policy": "A single fixed Banker stake on each coup with one or more signals. A tie pushes.",
+    "interval": "Normal 95% ratio interval with shoewise clustering; includes shoes without wagers."
+  },
+  "counts": {
+    "coups": 7411304,
+    "triggered_coups": 4061156,
+    "trigger_frequency": 0.547967807014798,
+    "side_wagers": 7030239,
+    "side_hits": 100164
+  },
+  "sensitivity": [
+    {
+      "base_ratio": 0,
+      "stake_units": 7030239.0,
+      "net_units": 708045.0,
+      "roi": 0.10071421469455022,
+      "lower_95": 0.09293414155017066,
+      "upper_95": 0.10849428783892978
+    },
+    {
+      "base_ratio": 1,
+      "stake_units": 11091395.0,
+      "net_units": 664901.25,
+      "roi": 0.05994748631709537,
+      "lower_95": 0.055005427541009844,
+      "upper_95": 0.0648895450931809
+    },
+    {
+      "base_ratio": 2,
+      "stake_units": 15152551.0,
+      "net_units": 621757.5,
+      "roi": 0.04103318972495126,
+      "lower_95": 0.03739169516284248,
+      "upper_95": 0.04467468428706005
+    },
+    {
+      "base_ratio": 5,
+      "stake_units": 27336019.0,
+      "net_units": 492326.25,
+      "roi": 0.018010166366946117,
+      "lower_95": 0.0159009994736823,
+      "upper_95": 0.020119333260209933
+    },
+    {
+      "base_ratio": 10,
+      "stake_units": 47641799.0,
+      "net_units": 276607.5,
+      "roi": 0.005805983522998366,
+      "lower_95": 0.004426218725376064,
+      "upper_95": 0.007185748320620668
+    }
+  ],
+  "by_tie": [
+    {
+      "total": 0,
+      "threshold": 7,
+      "net_payout": 150,
+      "active": true,
+      "signals": 704992,
+      "hits": 5394,
+      "trigger_frequency": 0.09512388103362107,
+      "hit_probability": 0.007651150651354909,
+      "stake_units": 704992.0,
+      "net_units": 109502.0,
+      "roi": 0.15532374835459126,
+      "lower_95": 0.12461020347828047,
+      "upper_95": 0.18603729323090204
+    },
+    {
+      "total": 1,
+      "threshold": 7,
+      "net_payout": 215,
+      "active": false,
+      "signals": 0,
+      "hits": 0,
+      "trigger_frequency": 0.0,
+      "hit_probability": null,
+      "stake_units": 0.0,
+      "net_units": 0.0,
+      "roi": null,
+      "lower_95": null,
+      "upper_95": null
+    },
+    {
+      "total": 2,
+      "threshold": 6,
+      "net_payout": 225,
+      "active": true,
+      "signals": 928799,
+      "hits": 4562,
+      "trigger_frequency": 0.1253219406463424,
+      "hit_probability": 0.004911719327863186,
+      "stake_units": 928799.0,
+      "net_units": 102213.0,
+      "roi": 0.1100485680970802,
+      "lower_95": 0.07802973191735976,
+      "upper_95": 0.14206740427680065
+    },
+    {
+      "total": 3,
+      "threshold": 7,
+      "net_payout": 200,
+      "active": false,
+      "signals": 0,
+      "hits": 0,
+      "trigger_frequency": 0.0,
+      "hit_probability": null,
+      "stake_units": 0.0,
+      "net_units": 0.0,
+      "roi": null,
+      "lower_95": null,
+      "upper_95": null
+    },
+    {
+      "total": 4,
+      "threshold": 7,
+      "net_payout": 120,
+      "active": true,
+      "signals": 638736,
+      "hits": 5780,
+      "trigger_frequency": 0.08618402375614331,
+      "hit_probability": 0.009049122015981563,
+      "stake_units": 638736.0,
+      "net_units": 60644.0,
+      "roi": 0.09494376393376919,
+      "lower_95": 0.06706766097987972,
+      "upper_95": 0.12281986688765865
+    },
+    {
+      "total": 5,
+      "threshold": 7,
+      "net_payout": 110,
+      "active": true,
+      "signals": 675074,
+      "hits": 6718,
+      "trigger_frequency": 0.09108707455530093,
+      "hit_probability": 0.009951501613156484,
+      "stake_units": 675074.0,
+      "net_units": 70624.0,
+      "roi": 0.10461667906036967,
+      "lower_95": 0.07840531378647173,
+      "upper_95": 0.13082804433426762
+    },
+    {
+      "total": 6,
+      "threshold": 7,
+      "net_payout": 45,
+      "active": true,
+      "signals": 691410,
+      "hits": 16482,
+      "trigger_frequency": 0.09329127505766867,
+      "hit_probability": 0.023838243589187312,
+      "stake_units": 691410.0,
+      "net_units": 66762.0,
+      "roi": 0.0965592051026164,
+      "lower_95": 0.08007295916464473,
+      "upper_95": 0.11304545104058807
+    },
+    {
+      "total": 7,
+      "threshold": 4,
+      "net_payout": 45,
+      "active": true,
+      "signals": 1533674,
+      "hits": 36284,
+      "trigger_frequency": 0.2069371327906668,
+      "hit_probability": 0.023658222021107483,
+      "stake_units": 1533674.0,
+      "net_units": 135390.0,
+      "roi": 0.08827821297094428,
+      "lower_95": 0.0772738076948176,
+      "upper_95": 0.09928261824707095
+    },
+    {
+      "total": 8,
+      "threshold": 6,
+      "net_payout": 80,
+      "active": true,
+      "signals": 854479,
+      "hits": 11539,
+      "trigger_frequency": 0.11529401573596225,
+      "hit_probability": 0.013504135268391617,
+      "stake_units": 854479.0,
+      "net_units": 80180.0,
+      "roi": 0.09383495673972093,
+      "lower_95": 0.07395392616298113,
+      "upper_95": 0.11371598731646074
+    },
+    {
+      "total": 9,
+      "threshold": 6,
+      "net_payout": 80,
+      "active": true,
+      "signals": 1003075,
+      "hits": 13405,
+      "trigger_frequency": 0.1353439286797573,
+      "hit_probability": 0.013363905989083567,
+      "stake_units": 1003075.0,
+      "net_units": 82730.0,
+      "roi": 0.082476385115769,
+      "lower_95": 0.06439092725502062,
+      "upper_95": 0.1005618429765174
+    }
+  ],
+  "background_exposure": {
+    "base_ratio": 1,
+    "untriggered_fraction": 0.4,
+    "method": "Expected additional one-unit Banker exposure on 40% of untriggered coups; no extra draws.",
+    "stake_units": 12431454.2,
+    "net_units": 650907.65,
+    "roi": 0.05235973519493802,
+    "lower_95": 0.047949849993062045,
+    "upper_95": 0.056769620396814
+  },
+  "controls": {
+    "flat_all_ties": {
+      "stake_units": 74113040.0,
+      "net_units": -8058455.0,
+      "roi": -0.10873194514757457,
+      "lower_95": -0.11107619496948404,
+      "upper_95": -0.10638769532566511
+    },
+    "flat_active_ties": {
+      "stake_units": 59290432.0,
+      "net_units": -6423712.0,
+      "roi": -0.10834314717086224,
+      "lower_95": -0.11074976060355746,
+      "upper_95": -0.10593653373816703
+    },
+    "flat_any_tie_9_to_1": {
+      "stake_units": 7411304.0,
+      "net_units": -369304.0,
+      "roi": -0.04982982751753268,
+      "lower_95": -0.05193926634769942,
+      "upper_95": -0.04772038868736593
+    },
+    "flat_banker": {
+      "stake_units": 7411304.0,
+      "net_units": -78127.75,
+      "roi": -0.010541700893661897,
+      "lower_95": -0.011204716030828014,
+      "upper_95": -0.00987868575649578
+    },
+    "triggered_banker": {
+      "stake_units": 4061156.0,
+      "net_units": -43143.75,
+      "roi": -0.010623514585502257,
+      "lower_95": -0.011520187538202107,
+      "upper_95": -0.009726841632802406
+    }
+  },
+  "exact_examples": {
+    "seed": 271828,
+    "cut_cards": 52,
+    "total": 7,
+    "threshold": 4,
+    "net_payout": 45,
+    "tags": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -8,
+      2,
+      1
+    ],
+    "fresh_probability": 0.0203500268072825,
+    "fresh_net_return": -0.06389876686500495,
+    "break_even_probability": 0.021739130434782608,
+    "states": [
+      {
+        "shoe": 1,
+        "coup": 23,
+        "remaining_cards": 308,
+        "remaining_counts": [
+          93,
+          21,
+          22,
+          27,
+          25,
+          25,
+          19,
+          27,
+          28,
+          21
+        ],
+        "running_count": 25,
+        "true_count": 4.220779220779221,
+        "probability": 0.02219525830774499,
+        "side_net_return": 0.020981882156269727,
+        "banker_net_return": -0.010671431761567037,
+        "combined_net_return_1_to_1": 0.005155225197351345,
+        "previous_coup": {
+          "point_values": [
+            0,
+            4,
+            4,
+            6,
+            9,
+            3
+          ],
+          "running_count_before": 23,
+          "running_count_after": 25,
+          "remaining_before": 314
+        }
+      },
+      {
+        "shoe": 2,
+        "coup": 25,
+        "remaining_cards": 300,
+        "remaining_counts": [
+          92,
+          23,
+          20,
+          20,
+          25,
+          24,
+          24,
+          26,
+          22,
+          24
+        ],
+        "running_count": 25,
+        "true_count": 4.333333333333333,
+        "probability": 0.021685373023853254,
+        "side_net_return": -0.0024728409027503506,
+        "banker_net_return": -0.00982759552881485,
+        "combined_net_return_1_to_1": -0.0061502182157826,
+        "previous_coup": {
+          "point_values": [
+            9,
+            3,
+            0,
+            0
+          ],
+          "running_count_before": 22,
+          "running_count_after": 25,
+          "remaining_before": 304
+        }
+      }
+    ]
+  }
+}

@@ -9,6 +9,12 @@
   <meta property="og:description" content="A reproducible probability and Monte Carlo study of fixed-score ties in eight-deck baccarat.">
   <meta property="og:url" content="https://ravhello.github.io/baccarat/">
   <meta property="og:image" content="https://ravhello.github.io/baccarat/assets/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Baccarat Tie Lab preview showing a simulated eight-deck test and exact tie probabilities.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ravhello.github.io/baccarat/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Baccarat Tie Lab preview showing a simulated eight-deck test and exact tie probabilities.">
   <link rel="canonical" href="https://ravhello.github.io/baccarat/">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="project.css">
@@ -67,6 +73,24 @@
         <img src="assets/counting-study.png" alt="Exact tie probabilities, simulated policy returns and a Banker-only diagnostic" loading="lazy" decoding="async">
         <figcaption>Exact tie probabilities, the three policies and the Banker-only diagnostic.</figcaption>
       </figure>
+    </section>
+    <section class="project-block" aria-labelledby="model-checks-title">
+      <h2 id="model-checks-title">Model checks</h2>
+      <p>The fresh-shoe tests are separate from the 100,000-shoe policy backtest above.</p>
+      <div class="model-figures">
+        <figure>
+          <a href="assets/tie-probabilities.png" aria-label="Open the full-size tie probability chart">
+            <img src="assets/tie-probabilities.png" width="1241" height="835" alt="Exact and simulated tie probabilities by total. Seven is the most frequent tie." loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>All ten tie totals.</strong> Exact probabilities compared with 750,000 simulated coups from a fresh eight-deck shoe. The lower panel shows deviations and pointwise 95% Wilson intervals.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/removal-effects.png" aria-label="Open the full-size card removal heatmap">
+            <img src="assets/removal-effects.png" width="1264" height="870" alt="Matrix of exact tie-probability changes after removing one card, measured in basis points" loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>One-card removal.</strong> Exact changes in tie probability from a fresh eight-deck shoe, measured in basis points.</figcaption>
+        </figure>
+      </div>
     </section>
     <section class="project-block" aria-labelledby="reproduce-title">
       <h2 id="reproduce-title">Reproduce the analysis</h2>

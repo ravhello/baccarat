@@ -193,9 +193,17 @@
 .result-chart img { display: block; width: 100%; height: auto; border-radius: .7rem; }
 .result-chart figcaption { margin-top: .55rem; font-size: .9rem; color: var(--portfolio-muted, #526258); }
 
+.model-figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.model-figures figure { min-width: 0; margin: 0; }
+.model-figures a { display: block; border-radius: .7rem; }
+.model-figures img { display: block; width: 100%; height: auto; border-radius: .7rem; }
+.model-figures figcaption { margin-top: .55rem; font-size: .9rem; line-height: 1.5; color: var(--portfolio-muted, #526258); }
+.model-figures strong { color: var(--portfolio-ink, #172921); }
+
 .code-block { margin: 1rem 0 0; padding: 1.1rem; border-radius: .7rem; background: var(--portfolio-dark, #112c23); color: #fffef9; white-space: pre-wrap; overflow-wrap: anywhere; }
 
 @media (max-width: 40rem) {
+  .model-figures { grid-template-columns: 1fr; }
   .table-wrap table { min-width: 0; font-size: .85rem; }
   .table-wrap :is(caption,th,td) { padding: .48rem .5rem; }
   .table-wrap :is(th,td):last-child { white-space: normal; }

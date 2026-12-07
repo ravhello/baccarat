@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baccarat Tie Lab · ravhello</title>
+  <meta name="description" content="A reproducible Monte Carlo and exact-probability study of baccarat ties, with companion wager costs and shoe-level uncertainty.">
+  <meta property="og:title" content="Baccarat Tie Lab · ravhello">
+  <meta property="og:description" content="A reproducible Monte Carlo and exact-probability study of baccarat ties, with companion wager costs and shoe-level uncertainty.">
+  <meta property="og:url" content="https://ravhello.github.io/baccarat/">
+  <meta property="og:image" content="https://ravhello.github.io/baccarat/assets/social-preview.png">
+  <link rel="canonical" href="https://ravhello.github.io/baccarat/">
+  <link rel="stylesheet" href="project.css">
+  <link rel="icon" href="data:,">
+
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top">
+    <nav class="wrap" aria-label="Project navigation">
+      <a href="https://ravhello.github.io/">ravhello · Project demos</a>
+      <a href="https://github.com/ravhello/baccarat">View repository on GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap" id="content">
+<section class="hero">
+      <div>
+        <p class="kicker">Probability and simulation</p>
+        <h1>Baccarat Tie Lab</h1>
+        <p class="lead">A reproducible study of how changing deck composition affects fixed-score ties in Punto Banco. The backtest compares flat betting and a historical count policy, with the cost of the companion wager included.</p>
+        <div class="actions">
+          <a class="action primary" href="#results">Inspect the benchmark</a>
+          <a class="action" href="https://github.com/ravhello/baccarat">Open the simulator</a>
+        </div>
+      </div>
+      <figure class="sheet dark-sheet">
+        <video controls playsinline preload="none" width="960" height="540" poster="assets/replay-poster.webp" aria-label="Recorded replay of the synthetic Baccarat Tie Lab study">
+          <source src="assets/study-replay.mp4" type="video/mp4">
+        </video>
+        <figcaption class="hint">Recorded simulation. The results describe the tested rules and stakes.</figcaption>
+      </figure>
+    </section>
+    <section class="block" id="results" aria-labelledby="benchmark-title">
+      <h2 id="benchmark-title">Three policies on the same simulated shoes</h2>
+      <p>The main study used 100,000 independently shuffled eight-deck shoes. Return is net units divided by all units staked. Confidence intervals are calculated per shoe, keeping correlated hands together.</p>
+      <div class="table-wrap" role="region" aria-label="Scrollable benchmark results" tabindex="0">
+        <table>
+          <caption>Main backtest, 100,000 simulated shoes</caption>
+          <thead><tr><th scope="col">Policy</th><th scope="col">Net return</th><th scope="col">95% interval</th></tr></thead>
+          <tbody>
+            <tr><td>Flat stakes on the same eight ties</td><td>−10.83%</td><td>−11.07% to −10.59%</td></tr>
+            <tr><td>Historical count signals, side stakes only</td><td>+10.07%</td><td>+9.29% to +10.85%</td></tr>
+            <tr><td>Historical count signals plus one Banker unit per triggered hand</td><td><strong>+5.99%</strong></td><td>+5.50% to +6.49%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <img src="assets/counting-study.png" alt="The published comparison chart of exact tie probabilities and simulated returns. The accompanying result table lists net returns and intervals." loading="lazy" decoding="async">
+        <figcaption>Exact probability examples and the matching simulated return comparison from the repository.</figcaption>
+      </figure>
+    </section>
+    <section class="block" aria-labelledby="reproduce-title">
+      <h2 id="reproduce-title">Reproduce the analysis</h2>
+      <p>The Python simulator reports exact probabilities and checks sensitivity to the cut, burn and companion wager assumptions. The published results are model estimates under the specified rules.</p>
+      <pre><code>python -m baccarat_lab counting --shoes 100000 --seed 20261206
+python -m unittest discover -s tests -v</code></pre>
+      <div class="actions">
+        <a class="action" href="https://github.com/ravhello/baccarat#reproduce-the-study">Methods and results</a>
+        <a class="action" href="https://github.com/ravhello/baccarat/blob/main/docs/results/counting-study.json">Primary report on GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><a href="https://ravhello.github.io/">All project demos</a></div></footer>
+</body>
+</html>
